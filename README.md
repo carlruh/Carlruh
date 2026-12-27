@@ -49,10 +49,6 @@
 [![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white "GitHub")][repo]
 [![VS Code](https://img.shields.io/badge/VS%20Code-0078D7?style=for-the-badge "VS Code")][repo]
 [![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black "Linux")][repo]
-<br />
-[![Security](https://img.shields.io/badge/Focus-Security-1F2937?style=for-the-badge "Security")][repo]
-[![Reversing](https://img.shields.io/badge/Focus-Reversing-111827?style=for-the-badge "Reversing")][repo]
-[![GameDev](https://img.shields.io/badge/Focus-Game%20Internals-374151?style=for-the-badge "GameDev")][repo]
 
 [repo]: https://github.com/Carlruh?tab=repositories
 
