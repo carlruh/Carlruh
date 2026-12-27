@@ -42,17 +42,17 @@
 <br />
 [![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=nodedotjs&logoColor=white "Node.js")][repo]
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white "HTML5")][repo]
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white "CSS3")][repo]
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge "CSS3")][repo]
 [![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white "MongoDB")][repo]
 <br />
 [![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white "Git")][repo]
 [![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white "GitHub")][repo]
-[![VS Code](https://img.shields.io/badge/VS%20Code-0078D7?style=for-the-badge&logo=visualstudiocode&logoColor=white "VS Code")][repo]
+[![VS Code](https://img.shields.io/badge/VS%20Code-0078D7?style=for-the-badge "VS Code")][repo]
 [![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black "Linux")][repo]
 <br />
-[![Security](https://img.shields.io/badge/-Malware%20Analysis-1F2937?style=for-the-badge&logo=kalilinux&logoColor=white "Security")][repo]
-[![Reversing](https://img.shields.io/badge/-Reverse%20Engineering-111827?style=for-the-badge&logo=gnubash&logoColor=white "Reversing")][repo]
-[![GameDev](https://img.shields.io/badge/-Game%20Security-374151?style=for-the-badge&logo=unity&logoColor=white "GameDev")][repo]
+[![Security](https://img.shields.io/badge/Focus-Security-1F2937?style=for-the-badge "Security")][repo]
+[![Reversing](https://img.shields.io/badge/Focus-Reversing-111827?style=for-the-badge "Reversing")][repo]
+[![GameDev](https://img.shields.io/badge/Focus-Game%20Internals-374151?style=for-the-badge "GameDev")][repo]
 
 [repo]: https://github.com/Carlruh?tab=repositories
 
