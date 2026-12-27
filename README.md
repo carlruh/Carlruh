@@ -13,12 +13,13 @@
 - 💬 Ask me about <b>Discord Bots, Python & Web Dev</b>, happy to chat.<br/>
 - 📫 Reach me via <a href="https://jaxor.com.tr"><b>jaxor.com.tr</b></a>
 
-[![Discord Profile](https://lanyard-profile-readme.vercel.app/api/1437451147924213823?theme=dark&bg=272727)](https://discord.com/users/1437451147924213823)
-
 <br />
 
 ## 🌏 **CONNECT WITH ME**
 
+<a href="https://discord.com/users/1437451147924213823">
+    <img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" title="Discord" alt="Discord"/>
+</a>
 <a href="https://www.github.com/Carlruh">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" title="GitHub" alt="GitHub"/>
 </a>
