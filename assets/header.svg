@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Carlruh — Discord Bots, Web Development, Game Internals, Malware Analysis">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090B11" />
+      <stop offset="52%" stop-color="#130D17" />
+      <stop offset="100%" stop-color="#0B0D14" />
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#334155" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.45" />
+    </linearGradient>
+
+    <linearGradient id="dividerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0" />
+      <stop offset="28%" stop-color="#E11D48" stop-opacity="0.9" />
+      <stop offset="52%" stop-color="#F59E0B" stop-opacity="0.9" />
+      <stop offset="76%" stop-color="#38BDF8" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="60%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#FDA4AF" />
+    </linearGradient>
+
+    <linearGradient id="shimmerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0" />
+      <stop offset="50%" stop-color="#F59E0B" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+
+    <radialGradient id="glowCrimson" cx="22%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0.28" />
+      <stop offset="55%" stop-color="#E11D48" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowGold" cx="50%" cy="68%" r="40%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowCyan" cx="84%" cy="76%" r="42%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.2" />
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="gridMaskGrad" cx="50%" cy="50%" r="54%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9" />
+      <stop offset="72%" stop-color="#FFFFFF" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-opacity="0.11" stroke-width="1" />
+    </pattern>
+
+    <mask id="gridFade">
+      <rect width="900" height="220" fill="url(#gridMaskGrad)" />
+    </mask>
+
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="898" height="218" rx="16" ry="16" />
+    </clipPath>
+
+    <filter id="softGlow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <style>
+      .mono {
+        font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace;
+      }
+      .sans {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      }
+      .title {
+        font-size: 54px;
+        font-weight: 800;
+        letter-spacing: 11px;
+        fill: url(#titleGrad);
+      }
+      .subtitle {
+        font-size: 13.5px;
+        font-weight: 500;
+        letter-spacing: 1.5px;
+        fill: #CBD5E1;
+      }
+      .prompt {
+        font-size: 12px;
+        fill: #94A3B8;
+        letter-spacing: 0.4px;
+      }
+      .badge-text {
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 0.8px;
+        fill: #E2E8F0;
+      }
+      .meta-text {
+        font-size: 10.5px;
+        letter-spacing: 1.8px;
+        fill: #64748B;
+      }
+      .cursor {
+        animation: blink 1.1s steps(1, end) infinite;
+      }
+      .glow-a {
+        animation: pulseA 7s ease-in-out infinite;
+      }
+      .glow-b {
+        animation: pulseB 8.5s ease-in-out infinite;
+      }
+      .shimmer {
+        animation: slideShimmer 6s ease-in-out infinite;
+      }
+      .dot-sep {
+        fill: #E11D48;
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes pulseA {
+        0%, 100% { opacity: 0.85; }
+        50% { opacity: 1; }
+      }
+      @keyframes pulseB {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.65; }
+      }
+      @keyframes slideShimmer {
+        0% { transform: translateX(-260px); opacity: 0; }
+        25% { opacity: 0.9; }
+        75% { opacity: 0.9; }
+        100% { transform: translateX(620px); opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Background gradient -->
+    <rect width="900" height="220" fill="url(#bg)" />
+
+    <!-- Subtle fading grid -->
+    <rect width="900" height="220" fill="url(#grid)" mask="url(#gridFade)" />
+
+    <!-- Ambient crimson, gold, and cyan glows -->
+    <rect class="glow-a" width="900" height="220" fill="url(#glowCrimson)" />
+    <rect class="glow-b" width="900" height="220" fill="url(#glowGold)" />
+    <rect class="glow-b" width="900" height="220" fill="url(#glowCyan)" />
+
+    <!-- Top highlight accent line -->
+    <rect x="0" y="0" width="900" height="2" fill="url(#dividerGrad)" opacity="0.65" />
+    <rect class="shimmer" x="180" y="0" width="220" height="2" fill="url(#shimmerGrad)" />
+
+    <!-- Subtle corner brackets -->
+    <path d="M 18 46 L 18 36 L 28 36" fill="none" stroke="#E11D48" stroke-opacity="0.35" stroke-width="1.2" />
+    <path d="M 882 46 L 882 36 L 872 36" fill="none" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.2" />
+    <path d="M 18 178 L 18 188 L 28 188" fill="none" stroke="#E11D48" stroke-opacity="0.35" stroke-width="1.2" />
+    <path d="M 882 178 L 882 188 L 872 188" fill="none" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.2" />
+
+    <!-- Terminal top bar -->
+    <g transform="translate(28, 25)">
+      <circle cx="0" cy="0" r="4.8" fill="#FF5F56" />
+      <circle cx="16" cy="0" r="4.8" fill="#FFBD2E" />
+      <circle cx="32" cy="0" r="4.8" fill="#27C93F" />
+      <text x="52" y="4" class="mono prompt">
+        <tspan fill="#E11D48" font-weight="600">carlruh</tspan><tspan fill="#64748B">@</tspan><tspan fill="#F59E0B">turkey</tspan><tspan fill="#64748B">:~$</tspan>
+      </text>
+      <rect class="cursor" x="188" y="-7" width="7" height="13" rx="1" fill="#E11D48" />
+    </g>
+
+    <!-- Thin top divider under chrome -->
+    <line x1="20" y1="42" x2="880" y2="42" stroke="#1E293B" stroke-opacity="0.85" stroke-width="1" />
+
+    <!-- Centered hero title -->
+    <g filter="url(#softGlow)">
+      <text x="456" y="114" text-anchor="middle" class="sans title">CARLRUH</text>
+    </g>
+
+    <!-- Glowing center divider with diamond -->
+    <rect x="195" y="129" width="510" height="1.5" fill="url(#dividerGrad)" />
+    <polygon points="450,124.5 455.5,129.75 450,135 444.5,129.75" fill="#F59E0B" />
+
+    <!-- Subtitle -->
+    <text x="450" y="158" text-anchor="middle" class="sans subtitle">
+      Discord Bots<tspan class="dot-sep" dx="10">·</tspan><tspan dx="10">Web Development</tspan><tspan class="dot-sep" dx="10">·</tspan><tspan dx="10">Game Internals</tspan><tspan class="dot-sep" dx="10">·</tspan><tspan dx="10">Malware Analysis</tspan>
+    </text>
+
+    <!-- Bottom-left origin label -->
+    <text x="32" y="198" class="mono meta-text">TURKEY · DEVELOPER</text>
+
+    <!-- Bottom-right jaxor.com.tr badge -->
+    <g transform="translate(744, 181)">
+      <rect width="126" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#E11D48" stroke-opacity="0.48" stroke-width="1" />
+      <circle cx="15" cy="12" r="3" fill="#E11D48" />
+      <text x="26" y="15.8" class="mono badge-text">jaxor.com.tr</text>
+    </g>
+  </g>
+
+  <!-- Outer subtle glowing border -->
+  <rect x="1" y="1" width="898" height="218" rx="16" ry="16" fill="none" stroke="url(#borderGrad)" stroke-width="1.2" />
+</svg>
